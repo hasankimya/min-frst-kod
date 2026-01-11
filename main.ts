@@ -4,7 +4,7 @@ input.onButtonPressed(Button.A, function () {
 input.onButtonPressed(Button.B, function () {
     basic.showIcon(IconNames.Sad)
 })
-input.onGesture(Gesture.Shake, function () {
+input.onGesture(Gesture.TiltRight, function () {
     basic.showNumber(randint(1, 6))
 })
 basic.showIcon(IconNames.Heart)
